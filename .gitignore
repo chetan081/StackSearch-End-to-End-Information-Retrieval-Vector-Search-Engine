@@ -1,0 +1,14 @@
+# Python virtual environment
+venv/
+env/
+
+# Cache files
+__pycache__/
+*.pyc
+
+# Datasets and large data files
+*.xml
+data/
+
+# Results (optional: you can keep this if you want to show your output plots)
+*.pkl
