@@ -31,19 +31,15 @@ The pre-processing engine automatically analyzes the dataset's linguistic proper
 
 ### Natural Language Distribution (Zipf's Law)
 Validates that the forum dataset follows standard linguistic term frequencies, crucial for tuning TF-IDF weights.
-![Zipf's Law Plot](results/zipf.png)<img width="640" height="480" alt="zipf" src="https://github.com/user-attachments/assets/974aa3d7-dcd8-4430-9abf-52daefc55ee5" />
-
+![Zipf's Law Plot](results/zipf.png)
 
 ### Domain Metadata & Faceted Tags
 Analysis of the most common user-generated tags (e.g., openings, rules, tactics) to prepare for faceted search filtering.
-![Top Tags Distribution](results/top_tags.png)<img width="1000" height="600" alt="top_tags" src="https://github.com/user-attachments/assets/9e5ad9a9-0430-4643-9536-3969fb232ed9" />
-
+![Top Tags Distribution](results/top_tags.png)
 
 ### Corpus Vocabulary Profiling
 Visual verification of domain-specific topics extracted after aggressive NLTK stopword filtering.
 ![Word Cloud](results/wordcloud.png)
-<img width="640" height="480" alt="wordcloud" src="https://github.com/user-attachments/assets/11a7b317-527e-43b8-ad52-a2fbf31947ff" />
-
 
 ---
 
